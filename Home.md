@@ -4,22 +4,23 @@ You will find all of our documentation for the current release below and in the 
 
     
 * **Installation**
-    * [System requirements]
-    * [Installing leADS]
-    * [Installing dependencies]
+    * System requirements
+    * Installing leADS
+    * Installing dependencies
 
 * **Test samples and objects**
-    * [Download samples]
-    * [Download objects]
+    * Download samples
+    * Download objects
 
 * **Predicting**
-    * [Examples to predicting pathways]
-    * [Examples to predicting pathways with model specific]
+    * Examples to predicting pathways
+    * Examples to predicting pathways with model specific
 
 * **Preprocessing**
-    * [Basic usage]
+    * Basic Usage
+
 * **Training**
-    * [Training leADS]
+    * Training leADS
     * Peer-based learning [TO BE ADDED]
     * Learning as partial multi-label data [TO BE ADDED]
 
