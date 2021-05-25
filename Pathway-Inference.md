@@ -2,37 +2,22 @@
 
 Here we show you how to make pathway inferences using leADS. We provide a description of arguments that are used in all tutorial examples: 
 
-*--soft-voting* is a boolean variable indicating whether to predict labels based on the calibrated sums of the predicted probabilities from an ensemble
-
-*--pref-rank* is a boolean variable indicating whether to predict labels based on ranking strategy
-
-*--top-k-rank* is of type integer that corresponds to the top k labels to be considered for predicting
-
-*--binarize* is a boolean variable indicating whether to binarize data
-
-*--use-external-features* is a boolean variable indicating whether to use external features that are included in data
-
-*--cutting-point* is the cutting point after which binarize operation is halted in the input data
-
-*--decision-threshold* corresponds the cutoff threshold for prediction
-
-*--object-name* is an object containing the preprocessed MetaCyc database
-
-*--pathway2ec-name* is a matrix representing Pathway-EC association
-
-*--pathway2ec-idx-name* corresponds the pathway2ec association indices
-
-*--hin-name* is the heterogeneous information network
-
-*--features-name* is features corresponding ECs and pathways
-
-*--file-name* corresponds the name of several preprocessed files (without extension)
-
-*--batch* is batch size
-
-*--num-jobs* corresponds the number of parallel workers
-
-*--model-name* corresponds the name of the model excluding any *EXTENSION*. 
+* *--soft-voting* is a boolean variable indicating whether to predict labels based on the calibrated sums of the predicted probabilities from an ensemble
+*  *--pref-rank* is a boolean variable indicating whether to predict labels based on ranking strategy
+*  *--top-k-rank* is of type integer that corresponds to the top k labels to be considered for predicting
+*  *--binarize* is a boolean variable indicating whether to binarize data
+*  *--use-external-features* is a boolean variable indicating whether to use external features that are included in data
+*  *--cutting-point* is the cutting point after which binarize operation is halted in the input data
+*  *--decision-threshold* corresponds the cutoff threshold for prediction
+*  *--object-name* is an object containing the preprocessed MetaCyc database
+*  *--pathway2ec-name* is a matrix representing Pathway-EC association
+*  *--pathway2ec-idx-name* corresponds the pathway2ec association indices
+*  *--hin-name* is the heterogeneous information network
+*  *--features-name* is features corresponding ECs and pathways
+*  *--file-name* corresponds the name of several preprocessed files (without extension)
+*  *--batch* is batch size
+*  *--num-jobs* corresponds the number of parallel workers
+*  *--model-name* corresponds the name of the model excluding any *EXTENSION*. 
 
 The model name will have *.pkl* extension. The arguments *--X-name* is the input space of multi-label data. For the dataset, any multi-label dataset can be employed.
 
