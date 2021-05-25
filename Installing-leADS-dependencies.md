@@ -1,4 +1,4 @@
-# Installing leADS dependencies
+
 
 If you do not already have the dependencies for leADS installed on your computer, we've listed how to download and install each one below.The required packages include:
 
