@@ -9,5 +9,5 @@ For all experiments, navigate to ``src`` folder then run the commands of your ch
 
 ## System requirements:
 
-The codebase is tested to work under Python 3.7. Python 2.x isn't supported and never will be, sorry for any inconvenience. Installing leADS by cloning the development version from GitHub will require you to [install dependencies](https://github.com/hallamlab/leADS/wiki/Installing-leADS-dependencies) that you do not already have installed.
+The codebase is tested to work under Python 3.7. Python 2.x isn't supported and never will be, sorry for any inconvenience. Installing leADS by cloning the development version from GitHub will require you to [install dependencies](https://github.com/hallamlab/leADS/wiki/Installing-leADS-dependencies) that you do not already have pre-installed.
 
