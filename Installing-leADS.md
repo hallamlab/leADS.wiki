@@ -1,5 +1,4 @@
 
-# Installing leADS
 
 Run the following commands to clone the repository to an appropriate location:
 
