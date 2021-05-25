@@ -1,16 +1,18 @@
-Welcome to the leADS wiki! You will find all of our documentation for the current release below and in the sidebar to the right. It is divided into six main parts:
+# Welcome to the leADS wiki! 
+
+You will find all of our documentation for the current release below and in the sidebar to the right. It is divided into six main parts:
 
     
-    Installation
+    1. **Installation**
         System Requirements
         Installing leADS
         Installing dependencies
 
-    Test samples and objects
+    2. **Test samples and objects**
         Download samples
         Download objects
 
-    Usage
+    3. **Usage**
         Preprocessing
       
         Training
