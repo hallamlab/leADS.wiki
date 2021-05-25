@@ -36,11 +36,11 @@ Make sure to store data and objects in a folder different than pre-trained model
     - **biocyc_features.pkl**: related features used for bag based learning. 
     - **bag_pathway.pkl**: grouping pathways to bags of size (200, 2526).
     - **bag_centroid.npz**: bags centroid of size (200, 128).
-    - **leADS.pkl**: a pretrained model using **biocyc21_Xe.pkl** and **biocyc21_y.pkl** with nPSP (k=50), ensemble size 10, , and per% = 70%. This model was trained using class-labels (pathways) approach.
+    - **leADS.pkl**: a pretrained model using **biocyc21_Xe.pkl** and **biocyc21_y.pkl** with nPSP (k=50), ensemble size 10, and per% = 70%. This model was trained using class-labels (pathways) approach.
     - **leADS_samples.pkl**: indices of 4752 samples from **biocyc21_Xe.pkl**.
-    - **leADS_F.pkl**: a pretrained model using **biocyc21_Xe.pkl**, **biocyc21_y.pkl**, and **biocyc21_B.pkl** with variation ( k=50), ensemble size = 10, and per% = 70%. This model was trained using factorization approach.
+    - **leADS_F.pkl**: a pretrained model using **biocyc21_Xe.pkl**, **biocyc21_y.pkl**, and **biocyc21_B.pkl** with variation (k=50), ensemble size = 10, and per% = 70%. This model was trained using factorization approach.
     - **leADS_F_samples.pkl**: indices of 5940 samples from **biocyc21_Xe.pkl**.
-    - **leADS_D.pkl**: a pretrained model using **biocyc21_Xe.pkl**, **biocyc21_y.pkl**, and **biocyc21_B.pkl** with variation ( k=50), ensemble size = 10, and per% = 30%. This model was trained using dependency approach.
+    - **leADS_D.pkl**: a pretrained model using **biocyc21_Xe.pkl**, **biocyc21_y.pkl**, and **biocyc21_B.pkl** with variation (k=50), ensemble size = 10, and per% = 30%. This model was trained using dependency approach.
     - **leADS_D_samples.pkl**: indices of 2545 samples from **biocyc21_Xe.pkl**.
     - **leADS_Dy.pkl**: a pretrained model using **biocyc21_Xe.pkl** and **biocyc21_y.pkl** using leADS_D_samples.pkl samples with ensemble size = 10.
     
