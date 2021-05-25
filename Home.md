@@ -4,7 +4,6 @@ You will find all of our documentation for the current release below and in the 
 
     
 * **Installation**
-    * System requirements
     * [Installing leADS](https://github.com/hallamlab/leADS/wiki/Installing-leADS)
     * Installing dependencies
 
