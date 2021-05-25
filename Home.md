@@ -13,7 +13,6 @@ Welcome to the leADS wiki! You will find all of our documentation for the curren
     Usage
         Preprocessing
       
-
         Training
             Training leADS
             Peer-based learning [TO BE ADDED]
