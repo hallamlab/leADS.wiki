@@ -17,7 +17,7 @@ You will find all of our documentation for the current release below and in the 
     * [Examples to predicting pathways with model specific](https://github.com/hallamlab/leADS/wiki/Pathway-Inference#examples-to-predicting-pathways-with-model-specific)
 
 * **Preprocessing**
-    * Basic Usage
+    * [Basic Usage ](https://github.com/hallamlab/leADS/wiki/Preprocessing)
 
 * **Training**
     * Training leADS
