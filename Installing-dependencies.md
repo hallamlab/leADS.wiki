@@ -2,7 +2,7 @@
 
 If you do not already have the dependencies for leADS installed on your computer, we've listed how to download and install each one below.The required packages include:
 
-- **[Anaconda]**(https://www.anaconda.com/)
+- [Anaconda](https://www.anaconda.com/)
 
   **Citation**: Anaconda Software Distribution. Computer software. Vers. 2-2.4.0. Anaconda, Nov. 2016. Web. <https://anaconda.com>. 
 - [NumPy](https://numpy.org/) (>= 1.15)
