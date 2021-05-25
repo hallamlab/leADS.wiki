@@ -20,6 +20,6 @@ You will find all of our documentation for the current release below and in the 
     * [Basic Usage ](https://github.com/hallamlab/leADS/wiki/Preprocessing)
 
 * **Training**
-    * Training leADS
+    * [Training leADS](https://github.com/hallamlab/leADS/wiki/Training)
     
 Don't see what you're looking for? Create an issue using the GitHub issue tracker.
