@@ -22,7 +22,7 @@ You will find all of our documentation for the current release below and in the 
 
 * **Advanced Usage**
     * [Preprocessing](https://github.com/hallamlab/leADS/wiki/Advanced-Usage#preprocessing)- How can I generate specific files of my choice?
-    * [Training leADS](https://github.com/hallamlab/leADS/wiki/Training)- How can I train leADS to my specifications? 
+    * [Training leADS](https://github.com/hallamlab/leADS/wiki/Advanced-Usage#training)- How can I train leADS to my specifications? 
 
 *  **Glossary** 
 
