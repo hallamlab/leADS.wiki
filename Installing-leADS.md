@@ -15,12 +15,12 @@ The codebase is tested to work on Linux, Windows and macOS under Python 3.7. Pyt
 
 If you do not already have the dependencies for leADS installed on your computer, we've listed how to download and install each one below.The required packages include:
 
-*  Anaconda
-*  NumPy (Version: >= 1.15)
-*  scikit-learn (Version: >= 0.20)
-*  pandas (Version: >= 0.23)
-*  NetworkX (Version: >= 2.2)
-*  scipy (Version: ==1.2)
+*  [Anaconda](https://www.anaconda.com/)
+*  [NumPy](http://www.numpy.org/) (Version: >= 1.15)
+*  [scikit-learn](https://scikit-learn.org/stable/) (Version: >= 0.20)
+*  [pandas](http://pandas.pydata.org/) (Version: >= 0.23)
+*  [NetworkX](https://networkx.github.io/) (Version: >= 2.2)
+*  [scipy](https://www.scipy.org/index.html)(Version: ==1.2)
 
 To install the dependencies run the following command:
 
