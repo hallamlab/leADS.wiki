@@ -50,7 +50,7 @@ python main.py --predict \
 --dspath "[path to the dataset folder]" \
 --mdpath "[path to the pretrained model]" \
 --rspath "[path to storing results]" \
---batch 50 \
+--batch 30 \
 --num-jobs 2 
 ```
 ## leADS specific arguments: 
