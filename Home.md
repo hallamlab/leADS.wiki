@@ -21,7 +21,7 @@ You will find all of our documentation for the current release below and in the 
     * [Example usage](https://github.com/hallamlab/leADS/wiki/Tutorial-to-predicting-pathways#example-usage)- How do I run leADS?
 
 * **Advanced Usage**
-    * [Preprocessing](https://github.com/hallamlab/leADS/wiki/Preprocessing)- How can I generate specific files of my choice?
+    * [Preprocessing](https://github.com/hallamlab/leADS/wiki/Advanced-Usage#preprocessing)- How can I generate specific files of my choice?
     * [Training leADS](https://github.com/hallamlab/leADS/wiki/Training)- How can I train leADS to my specifications? 
 
 *  **Glossary** 
