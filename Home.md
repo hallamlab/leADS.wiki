@@ -17,7 +17,7 @@ You will find all of our documentation for the current release below and in the 
     * [Downloading required files](https://github.com/hallamlab/leADS/wiki/Download-required-files)- What files do I need for a successful run?
 
 * **Quick start**
-    * [Tutorial to predicting pathways](https://github.com/hallamlab/leADS/wiki/Pathway-Inference)- How can I use leADS for predicting pathways?
+    * [Tutorial to predicting pathways](https://github.com/hallamlab/leADS/wiki/Tutorial-to-predicting-pathways)- How can I use leADS for predicting pathways?
     * [Example usage](https://github.com/hallamlab/leADS/wiki/Pathway-Inference)- How do I run leADS?
 
 * **Advanced Usage**
