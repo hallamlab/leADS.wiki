@@ -5,9 +5,9 @@
 You will find all of our documentation for the current release below and in the sidebar to the right. 
 
 * **Introduction**
-    * About- What is leADS?
-    * Citation- How should I cite leADS?
-    * Contact- Who do I contact in case of issues? 
+    * [About](https://github.com/hallamlab/leADS/wiki/Introduction#about)- What is leADS?
+    * [Citation](https://github.com/hallamlab/leADS/wiki/Introduction#citing)- How should I cite leADS?
+    * [Contact](https://github.com/hallamlab/leADS/wiki/Introduction#contact-information)- Who do I contact in case of issues? 
     
 * **Installation**
     * [Installing leADS](https://github.com/hallamlab/leADS/wiki/Installing-leADS)- How do I install leADS?
