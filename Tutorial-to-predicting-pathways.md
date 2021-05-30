@@ -2,7 +2,7 @@
 leADS is used to accurately predict pathways in both organismal and multi-organismal genomes. This tutorial is meant to walk you through the basic steps of pathway prediction using either your own input data or the test data provided by us. Once the input (in the specified format below), trained model and other required files are provided, a detailed pathway report is generated that can be used for further inference and analysis. 
 
 ## Input
-The input for pathway predictions is either a .pf file generated directly by [MetaPathways v2](https://github.com/hallamlab/metapathways2) or a .pkl file generated after following the steps under [Advanced Usage](https://github.com/hallamlab/leADS/wiki/Preprocessing). One can also use the [files](https://github.com/hallamlab/leADS/wiki/Download-required-files#additional-files) provided by us. 
+The input for pathway predictions is either a .pf file generated directly by [MetaPathways v2](https://github.com/hallamlab/metapathways2) or a .pkl file generated after following the steps under [Advanced Usage](https://github.com/hallamlab/leADS/wiki/Advanced-Usage#preprocessing). One can also use the [files](https://github.com/hallamlab/leADS/wiki/Download-required-files#additional-files) provided by us. 
 
 **Note:** Any multi-label dataset can be used as input for prediction. 
 
