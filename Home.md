@@ -14,7 +14,7 @@ You will find all of our documentation for the current release below and in the 
     * [Installing dependencies](https://github.com/hallamlab/leADS/wiki/Installing-leADS#installing-dependencies)- What sort of computer and packages are required to run leADS? 
 
 * **Required files**
-    * [Downloading required files](https://github.com/hallamlab/leADS/wiki/Test-Samples-and-Objects)- What files do I need for a successful run?
+    * [Downloading required files](https://github.com/hallamlab/leADS/wiki/Download-required-files)- What files do I need for a successful run?
 
 * **Quick start**
     * [Tutorial to predicting pathways](https://github.com/hallamlab/leADS/wiki/Pathway-Inference)- How can I use leADS for predicting pathways?
