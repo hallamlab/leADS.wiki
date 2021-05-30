@@ -24,5 +24,7 @@ You will find all of our documentation for the current release below and in the 
     * [Preprocessing](https://github.com/hallamlab/leADS/wiki/Preprocessing)- How can I generate specific files of my choice?
     * [Training leADS](https://github.com/hallamlab/leADS/wiki/Training)- How can I train leADS to my specifications? 
 
+*** Glossary** 
+
     
 Don't see what you're looking for? Create an issue using the GitHub issue tracker.
