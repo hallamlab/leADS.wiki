@@ -11,7 +11,7 @@ You will find all of our documentation for the current release below and in the 
     
 * **Installation**
     * [Installing leADS](https://github.com/hallamlab/leADS/wiki/Installing-leADS)- How do I install leADS?
-    * [Installing dependencies](https://github.com/hallamlab/leADS/wiki/Installing-leADS-dependencies)- What sort of computer and packages are required to run leADS? 
+    * [Installing dependencies](https://github.com/hallamlab/leADS/wiki/Installing-leADS#installing-dependencies)- What sort of computer and packages are required to run leADS? 
 
 * **Required files**
     * [Downloading required files](https://github.com/hallamlab/leADS/wiki/Test-Samples-and-Objects)- What files do I need for a successful run?
