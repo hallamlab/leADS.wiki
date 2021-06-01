@@ -14,11 +14,11 @@ You will find all of our documentation for the current release below and in the 
     * [Installing dependencies](https://github.com/hallamlab/leADS/wiki/2.-Installing-leADS#installing-dependencies)- What sort of computer and packages are required to run leADS? 
 
 * **Required files**
-    * [Downloading required files](https://github.com/hallamlab/leADS/wiki/3.-Download-required-files)- What files do I need for a successful run?
+    * [Downloading files](https://github.com/hallamlab/leADS/wiki/3.-Download-files)- What files do I need for a successful run?
 
 * **Quickstart**
-    * [Tutorial to predicting pathways](https://github.com/hallamlab/leADS/wiki/4.-Tutorial-to-predicting-pathways)- How can I use leADS for predicting pathways?
-    * [Example usage](https://github.com/hallamlab/leADS/wiki/4.-Tutorial-to-predicting-pathways#examples)- How do I run leADS?
+    * [Tutorial to predicting pathways](https://github.com/hallamlab/leADS/wiki/4.-Tutorial-on-pathway-prediction)- How can I use leADS for predicting pathways?
+    * [Example usage](https://github.com/hallamlab/leADS/wiki/4.-Tutorial-on-pathway-prediction#examples)- How do I run leADS?
 
 * **Advanced usage**
     * [Preprocessing](https://github.com/hallamlab/leADS/wiki/5.-Advanced-usage#preprocessing)- How can I generate specific files of my choice?
