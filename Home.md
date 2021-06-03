@@ -20,9 +20,11 @@ You will find all of our documentation for the current release below and in the 
     * [Tutorial to predicting pathways](https://github.com/hallamlab/leADS/wiki/4.-Tutorial-on-pathway-prediction)- How can I use leADS for predicting pathways?
     * [Example usage](https://github.com/hallamlab/leADS/wiki/4.-Tutorial-on-pathway-prediction#examples)- How do I run leADS?
 
+* **Evaluation**
+
 * **Advanced usage**
-    * [Preprocessing](https://github.com/hallamlab/leADS/wiki/5.-Advanced-usage#preprocessing)- How can I generate specific files of my choice?
-    * [Training leADS](https://github.com/hallamlab/leADS/wiki/5.-Advanced-usage#training)- How can I train leADS to my specifications? 
+    * [Preprocessing](https://github.com/hallamlab/leADS/wiki/6.-Advanced-usage#preprocessing)- How can I generate specific files of my choice?
+    * [Training leADS](https://github.com/hallamlab/leADS/wiki/6.-Advanced-usage#training)- How can I train leADS to my specifications? 
 
 
 **[Glossary](https://github.com/hallamlab/leADS/wiki/6.-Glossary)** 
