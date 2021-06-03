@@ -24,7 +24,7 @@ You will find all of our documentation for the current release below and in the 
     * [Preprocessing](https://github.com/hallamlab/leADS/wiki/5.-Advanced-usage#preprocessing)- How can I generate specific files of my choice?
     * [Training leADS](https://github.com/hallamlab/leADS/wiki/5.-Advanced-usage#training)- How can I train leADS to my specifications? 
 
-*  **Glossary** 
+*  **[Glossary](https://github.com/hallamlab/leADS/wiki/6.-Glossary)** 
 
 ## Future works
 We will be adding more instructions on how to incorporate bags into the leADS framework, where a bag is comprised of correlated pathways (see [reMap](https://github.com/hallamlab/reMap)). Stay tuned!
