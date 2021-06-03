@@ -21,6 +21,8 @@ You will find all of our documentation for the current release below and in the 
     * [Example usage](https://github.com/hallamlab/leADS/wiki/4.-Tutorial-on-pathway-prediction#examples)- How do I run leADS?
 
 * **Evaluation**
+    * [Performance evaluation on Golden data](https://github.com/hallamlab/leADS/wiki/5.-Evaluation#example-1)- [XXX]
+    * [Performance evaluation on CAMI data](https://github.com/hallamlab/leADS/wiki/5.-Evaluation#example-2)- [XXX]
 
 * **Advanced usage**
     * [Preprocessing](https://github.com/hallamlab/leADS/wiki/6.-Advanced-usage#preprocessing)- How can I generate specific files of my choice?
