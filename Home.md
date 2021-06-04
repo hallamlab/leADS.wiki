@@ -29,7 +29,7 @@ You will find all of our documentation for the current release below and in the 
     * [Training leADS](https://github.com/hallamlab/leADS/wiki/6.-Advanced-usage#training)- How can I train leADS to my specifications? 
 
 
-**[Glossary](https://github.com/hallamlab/leADS/wiki/7.-Glossary)** 
+**[Glossary](https://github.com/hallamlab/leADS/wiki/7.-Glossary)** **[In Progress]**
 
 ## Future works
 We will be adding more instructions on how to incorporate bags into the leADS framework, where a bag is comprised of correlated pathways (see [reMap](https://github.com/hallamlab/reMap)). Stay tuned!
